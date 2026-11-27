@@ -1,0 +1,10 @@
+{
+  "nama": "Laporan Penelitian Sederhana",
+  "bab": [
+    {"judul": "BAB I Pendahuluan", "panduan": "Latar belakang, rumusan masalah, tujuan."},
+    {"judul": "BAB II Metode", "panduan": "Sumber data, periode, cara pengolahan (statistik deskriptif)."},
+    {"judul": "BAB III Hasil", "panduan": "Deskripsi data apa adanya + tabel; tanpa interpretasi berlebihan."},
+    {"judul": "BAB IV Pembahasan", "panduan": "Makna temuan, keterbatasan data."},
+    {"judul": "BAB V Penutup", "panduan": "Kesimpulan & saran."}
+  ]
+}

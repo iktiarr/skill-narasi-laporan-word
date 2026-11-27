@@ -1,0 +1,10 @@
+{
+  "nama": "Laporan Kegiatan / Kinerja",
+  "bab": [
+    {"judul": "Ringkasan Eksekutif", "panduan": "1 paragraf: capaian utama + angka kunci + 1 rekomendasi."},
+    {"judul": "Pendahuluan", "panduan": "Latar belakang, tujuan laporan, periode, sumber data."},
+    {"judul": "Hasil dan Pembahasan", "panduan": "Narasi tiap temuan dari data; sebut angka dan perubahan %, jelaskan penyebab dari catatan bila ada. Sertakan tabel ringkas."},
+    {"judul": "Kendala", "panduan": "Masalah yang tercatat; jangan mengarang kendala yang tidak ada di sumber."},
+    {"judul": "Kesimpulan dan Rekomendasi", "panduan": "Poin kesimpulan + rekomendasi yang bisa dikerjakan."}
+  ]
+}

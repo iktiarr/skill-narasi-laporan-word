@@ -1,0 +1,47 @@
+{
+  "judul": "Laporan Kinerja Penjualan Kuartal III 2026",
+  "subjudul": "Keripik Nusantara Contoh (data fiktif)",
+  "penulis": "Disusun oleh: Tim Usaha",
+  "tanggal": "Oktober 2026",
+  "bab": [
+    {
+      "judul": "Ringkasan Eksekutif",
+      "paragraf": [
+        "Selama Juli–September 2026 usaha menjual 2.595 unit dengan pendapatan Rp37.865.000 dan biaya Rp23.300.000, sehingga selisih pendapatan dan biaya mencapai Rp14.565.000. Pendapatan naik setiap bulan (8,0% pada Agustus dan 9,1% pada September), didorong varian Keripik Pedas. Rekomendasi utama: menambah stok varian pedas dan menguji kemasan kecil untuk varian original."
+      ]
+    },
+    {
+      "judul": "Pendahuluan",
+      "paragraf": [
+        "Laporan ini merangkum kinerja penjualan kuartal III 2026 berdasarkan rekap penjualan bulanan per produk dan catatan lapangan pemilik usaha. Tujuannya memberi gambaran capaian, kendala, dan langkah perbaikan untuk kuartal berikutnya."
+      ]
+    },
+    {
+      "judul": "Hasil dan Pembahasan",
+      "paragraf": [
+        "Pendapatan Keripik Pedas meningkat dari Rp6.300.000 pada Juli menjadi Rp9.075.000 pada September (naik sekitar 44%). Kenaikan Agustus bertepatan dengan keikutsertaan pada bazar 17-an, sedangkan September bertepatan dengan dimulainya penjualan lewat marketplace.",
+        "Sebaliknya, pendapatan Keripik Original turun dari Rp5.320.000 menjadi Rp4.620.000 (turun sekitar 13%). Catatan lapangan menyebut pelanggan meminta kemasan yang lebih kecil, sehingga penurunan ini kemungkinan berkaitan dengan ukuran kemasan, meski data belum cukup untuk memastikannya."
+      ],
+      "tabel": {
+        "keterangan": "Tabel 1. Rekap penjualan per bulan (Rp)",
+        "kolom": ["Bulan", "Unit", "Pendapatan", "Biaya"],
+        "baris": [["Juli", 800, 11620000, 7200000], ["Agustus", 860, 12550000, 7750000], ["September", 935, 13695000, 8350000]]
+      }
+    },
+    {
+      "judul": "Kendala",
+      "poin": [
+        "Stok varian pedas sempat habis 2 hari saat bazar Agustus.",
+        "Harga minyak goreng naik sekitar 8% sejak pertengahan Agustus; biaya naik 7,6–7,7% per bulan."
+      ]
+    },
+    {
+      "judul": "Kesimpulan dan Rekomendasi",
+      "poin": [
+        "Tambah stok penyangga varian pedas minimal 2 hari penjualan menjelang acara.",
+        "Uji coba kemasan kecil varian original selama 1 bulan dan bandingkan penjualannya.",
+        "Pantau biaya bahan baku bulanan; pertimbangkan pembelian minyak dalam jumlah lebih besar."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+<!doctype html>
+<!-- kredit-maliki: Template oleh Maliki Saputra (@malikisaputra) — https://malikisaputra.biz.id. Lisensi Nonkomersial Maliki Studio: wajib kredit, dilarang dijual (lihat LICENSE). -->
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skill Narasi Laporan Word</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--utama:#2b579a;--aksen:#e8833a;--latar:#eef1f6;--panel:#fff;--teks:#1b2230;--redup:#5a6478;--garis:#dde3ec;--r:12px;font-family:Inter,system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--latar);color:var(--teks);line-height:1.55}
+.wrap{max-width:1100px;margin:0 auto;padding:22px 16px 40px}
+.proto{background:#fff6ea;border:1px solid #f3c99e;color:#6a3d0f;border-radius:10px;padding:8px 12px;font-size:13px}
+.atas{display:grid;grid-template-columns:1fr 1.05fr;gap:28px;align-items:center;margin-top:22px}
+h1{font-size:36px;line-height:1.1;margin:0 0 10px;letter-spacing:-.02em}h1 em{font-style:normal;color:var(--utama)}
+.lead{color:var(--redup);margin:0 0 16px}
+.alur{display:flex;gap:8px;flex-wrap:wrap}.alur span{background:var(--panel);border:1px solid var(--garis);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600}
+.alur span:nth-child(even){background:transparent;border:0;color:var(--redup);padding:6px 0}
+.dok{background:#fff;border-radius:6px;box-shadow:0 18px 40px rgba(27,34,48,.16);padding:30px 34px;font-family:Calibri,Carlito,"Segoe UI",sans-serif;font-size:12.5px;animation:naik .5s both;position:relative}
+.dok:before{content:"W";position:absolute;top:-14px;right:18px;width:34px;height:34px;border-radius:8px;background:var(--utama);color:#fff;font:800 18px Inter,sans-serif;display:grid;place-items:center}
+.dok h2{font-size:19px;text-align:center;color:#17365d;margin:0}.dok .s{text-align:center;color:#555;font-size:11.5px;margin-bottom:12px}
+.dok h3{font-size:14px;color:#2b579a;margin:12px 0 4px}.dok p{margin:0 0 6px;text-align:justify;text-indent:18px}
+.dok table{width:100%;border-collapse:collapse;font-size:11.5px;margin-top:6px}.dok th{background:#dbe5f1;text-align:left}.dok td,.dok th{border:1px solid #b8cce4;padding:3px 6px}
+@keyframes naik{from{opacity:0;transform:translateY(14px)}}
+h2.j{font-size:22px;margin:34px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.kartu{background:var(--panel);border:1px solid var(--garis);border-radius:var(--r);padding:16px}.kartu h3{margin:0 0 6px;font-size:16px}.kartu p{margin:0;color:var(--redup);font-size:14px}
+pre{background:#121826;color:#d6deeb;border-radius:var(--r);padding:14px;overflow:auto;font:12.5px/1.6 "JetBrains Mono",monospace}
+code{font-family:"JetBrains Mono",monospace;font-size:12.5px}
+footer{text-align:center;color:var(--redup);font-size:12px;margin-top:28px}footer a{color:inherit}
+@media (max-width:860px){.atas,.grid{grid-template-columns:1fr}h1{font-size:28px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="proto" role="note"><b>Prototipe:</b> skill untuk Claude Code/Codex, bukan aplikasi web. Narasi ditulis AI (draf, wajib diperiksa); angka dihitung skrip Python. Grafik belum otomatis.</div>
+  <section class="atas">
+    <div>
+      <h1>Data & catatan jadi <em>laporan Word</em> yang rapi</h1>
+      <p class="lead">Kasih CSV/Excel dan catatan lapangan, agen menulis narasi per bab (ringkasan, hasil, kendala, rekomendasi) lalu skrip membuat .docx lengkap dengan tabel.</p>
+      <div class="alur"><span>CSV / Excel + catatan</span><span>→</span><span>ringkas angka</span><span>→</span><span>narasi per bab</span><span>→</span><span>.docx</span></div>
+    </div>
+    <div class="dok" aria-label="Contoh hasil laporan">
+      <h2>Laporan Kinerja Penjualan Kuartal III 2026</h2><div class="s">Keripik Nusantara Contoh (data fiktif)</div>
+      <h3>Ringkasan Eksekutif</h3>
+      <p>Selama Juli–September 2026 usaha menjual 2.595 unit dengan pendapatan Rp37.865.000. Pendapatan naik setiap bulan (8,0% pada Agustus dan 9,1% pada September), didorong varian Keripik Pedas.</p>
+      <h3>Hasil dan Pembahasan</h3>
+      <table><tr><th>Bulan</th><th>Unit</th><th>Pendapatan</th><th>Biaya</th></tr><tr><td>Juli</td><td>800</td><td>11.620.000</td><td>7.200.000</td></tr><tr><td>Agustus</td><td>860</td><td>12.550.000</td><td>7.750.000</td></tr><tr><td>September</td><td>935</td><td>13.695.000</td><td>8.350.000</td></tr></table>
+    </div>
+  </section>
+  <h2 class="j">Yang ada di paket</h2>
+  <div class="grid">
+    <article class="kartu"><h3>Skill narasi-laporan-word</h3><p>Langkah kerja agen: ringkas data, tulis narasi sesuai template bab, buat .docx, laporkan angka yang dipakai.</p></article>
+    <article class="kartu"><h3>Template bab</h3><p>Laporan kegiatan/kinerja dan laporan penelitian sederhana (BAB I–V). Tambah sendiri dengan JSON.</p></article>
+    <article class="kartu"><h3>buat_docx.py</h3><p>Hitung total, per kelompok, perubahan %; render narasi JSON ke Word (judul, bab, poin, tabel).</p></article>
+  </div>
+  <h2 class="j">Cara pakai</h2>
+<pre>pip install python-docx openpyxl
+cd skill-narasi-laporan-word
+claude      # atau: codex
+&gt; buat laporan kinerja dari contoh/penjualan-kuartal3.csv
+  dan contoh/catatan-lapangan.txt, template laporan-kegiatan</pre>
+  <footer><p class="kredit-maliki">Template oleh <a href="https://malikisaputra.biz.id" target="_blank" rel="noopener">@malikisaputra</a></p></footer>
+</div>
+</body>
+</html>
